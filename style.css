@@ -67,7 +67,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
     radial-gradient(ellipse at center, rgba(11,12,16,.55) 0%, rgba(11,12,16,.92) 60%, var(--bg) 100%),
     linear-gradient(to bottom, transparent 70%, var(--bg));
 }
-.hero-inner { position: relative; max-width: 640px; }
+.hero-inner { position: relative; max-width: 920px; }
 
 .avatar {
   width: 128px; height: 128px; margin: 0 auto 20px;
@@ -89,8 +89,8 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   letter-spacing: -.06em;
   margin: 8px 0 24px;
 }
-.tagline { font-size: clamp(17px, 2.2vw, 20px); font-weight: 600; margin-bottom: 14px; }
-.bio { color: #b6bac4; font-size: 15px; word-break: keep-all; }
+.tagline { font-size: clamp(17px, 2.2vw, 20px); font-weight: 600; margin-bottom: 14px; word-break: keep-all; text-wrap: balance; }
+.bio { color: #b6bac4; font-size: 15px; line-height: 1.75; word-break: keep-all; white-space: pre-line; text-wrap: balance; }
 
 .socials { display: flex; justify-content: center; gap: 22px; margin-top: 36px; }
 .socials a { width: 22px; height: 22px; color: var(--dim); transition: color .2s, transform .2s; }
